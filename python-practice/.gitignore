@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+04-files/yeni.txt
+04-files/yeni_icerik.txt
+04-files/with_dosya_yazma.txt
