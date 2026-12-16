@@ -26,12 +26,4 @@ For the file exercise, run these commands from the repository root so the script
 
 This exercise overwrites yeni.txt, yeni_icerik.txt and with_dosya_yazma.txt.
 
-## Review checklist
 
-Eleven scripts completed a sample run each. This checks basic execution only.
-
-- [ ] [Tuple indexing](review/variables.py) raises TypeError when using a pair of indices.
-- [ ] [Conditions](review/conditions.py) compares a string from input with an integer.
-- [ ] The grade calculator prints a literal placeholder when the student name does not match.
-
-[Original filenames](SOURCES.md)
